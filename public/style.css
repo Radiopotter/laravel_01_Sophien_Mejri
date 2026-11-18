@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    background-color: #141414;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background-image: url('/build/media/blogcinema1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+}
+
+.header h1 {
+    text-shadow: 3px 3px 5px black;
+    letter-spacing: 5px;
+}
+
+.header p {
+    text-shadow: 2px 2px 5px black;
+}
